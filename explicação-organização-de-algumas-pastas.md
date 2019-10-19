@@ -6,4 +6,4 @@
    - pages
       * Nesta pasta serão salvos os arquivos das classes do HTTParty contendo as requisições.
 - - -
-2. Na pasta _require_ exite os Métodos ***GET e POST*** para cada entidade. 
+2. Na pasta _require_ exite os Métodos ***GET e POST*** - para teste de requisição básica - 
