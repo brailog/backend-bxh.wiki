@@ -4,7 +4,7 @@ Essa foram as gem utilizadas durante o processo de desenvolvimento do projeto;
 |------|--------|
 |faker<!-- .element: style="text-align:center;" -->|https://github.com/faker-ruby/faker<!-- .element: style="text-align:right;" -->|
 |json<!-- .element: style="text-align:center;" -->|https://rubygems.org/gems/json/versions/1.8.3<!-- .element: style="text-align:right;" -->|
-|httparty<!-- .element: style="text-align:center;" -->|https://github.com/jnunemaker/httparty<!-- .element: style="text-align:right;" -->|
+|httparty<!-- .element: style="text-align:center;" -->|https://www.rubydoc.info/gems/httparty<!-- .element: style="text-align:right;" -->|
 |database_cleaner<!-- .element: style="text-align:center;" -->|https://github.com/faker-ruby/faker<!-- .element: style="text-align:right;" -->|
 |cucumber-rails<!-- .element: style="text-align:center;" -->|https://github.com/cucumber/cucumber-rails<!-- .element: style="text-align:right;" -->|
 |rspec-rails<!-- .element: style="text-align:center;" -->|https://github.com/rspec/rspec-rails<!-- .element: style="text-align:right;" -->|
