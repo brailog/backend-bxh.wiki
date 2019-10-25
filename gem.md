@@ -1,3 +1,5 @@
+
+
 Essa foram as gem utilizadas durante o processo de desenvolvimento do projeto;
 
 |gem|mais detalhe|
@@ -9,3 +11,4 @@ Essa foram as gem utilizadas durante o processo de desenvolvimento do projeto;
 |cucumber-rails<!-- .element: style="text-align:center;" -->|https://github.com/cucumber/cucumber-rails<!-- .element: style="text-align:right;" -->|
 |rspec-rails<!-- .element: style="text-align:center;" -->|https://github.com/rspec/rspec-rails<!-- .element: style="text-align:right;" -->|
 |pg<!-- .element: style="text-align:center;" -->|https://rubygems.org/gems/pg/versions/0.18.4<!-- .element: style="text-align:right;" -->|
+|rack-cors<!-- .element: style="text-align:center;" -->|https://github.com/cyu/rack-cors<!-- .element: style="text-align:right;" -->|
