@@ -2,5 +2,5 @@ Um "passo a passo" de como efetuar o testes  da API feitos até agora no backend
 O teste valida a requisição com o servidor e se os métodos _POST, GET, PUT, DELETE_ está funcionando de acordo com o esperado. 
 [**backend-bxh/cucumber**](https://github.com/brailog/backend-bxh/tree/develop/cucumber) 
 
-Chegando na pasta, apenas é preciso executar o _cucumber_ e esperar o teste ser executado. 
+Chegando na pasta, apenas é preciso executar digitando _cucumber_ e esperar o teste ser executado. 
 
