@@ -1,3 +1,5 @@
+
+
 Essa foram as gem utilizadas durante o processo de desenvolvimento do projeto;
 
 |gem|mais detalhe|
@@ -13,3 +15,8 @@ Essa foram as gem utilizadas durante o processo de desenvolvimento do projeto;
 |active record query trace<!-- .element: style="text-align:center;" -->|https://github.com/brunofacca/active-record-query-trace<!-- .element: style="text-align:right;" -->|
 |better errors<!-- .element: style="text-align:center;" -->|https://github.com/BetterErrors/better_errors<!-- .element: style="text-align:right;" -->|
 |pry byebug<!-- .element: style="text-align:center;" -->|https://github.com/deivid-rodriguez/pry-byebug<!-- .element: style="text-align:right;" -->|
+|rubocop<!-- .element: style="text-align:center;" -->|https://github.com/rubocop-hq/rubocop<!-- .element: style="text-align:right;" -->|
+
+
+
+
