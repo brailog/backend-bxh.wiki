@@ -1,5 +1,3 @@
-
-
 Essa foram as gem utilizadas durante o processo de desenvolvimento do projeto;
 
 |gem|mais detalhe|
@@ -12,3 +10,6 @@ Essa foram as gem utilizadas durante o processo de desenvolvimento do projeto;
 |rspec-rails<!-- .element: style="text-align:center;" -->|https://github.com/rspec/rspec-rails<!-- .element: style="text-align:right;" -->|
 |pg<!-- .element: style="text-align:center;" -->|https://rubygems.org/gems/pg/versions/0.18.4<!-- .element: style="text-align:right;" -->|
 |rack-cors<!-- .element: style="text-align:center;" -->|https://github.com/cyu/rack-cors<!-- .element: style="text-align:right;" -->|
+|active record query trace<!-- .element: style="text-align:center;" -->|https://github.com/brunofacca/active-record-query-trace<!-- .element: style="text-align:right;" -->|
+|better errors<!-- .element: style="text-align:center;" -->|https://github.com/BetterErrors/better_errors<!-- .element: style="text-align:right;" -->|
+|pry byebug<!-- .element: style="text-align:center;" -->|https://github.com/deivid-rodriguez/pry-byebug<!-- .element: style="text-align:right;" -->|
