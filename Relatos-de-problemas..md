@@ -44,3 +44,27 @@ end
 ```
 
 ***
+
+Enfrentei um problema no _models_, quando fui fazer um _JOIN_ (uma relação entre Company e Project) para listar os projetos de uma determinada empresa eu tive um problema, o rails não conseguia identificar a relação entre as duas entidades. Pelo que pesquisei tudo estava no models em relação a dependendo de **_has_many, belongs_to[...]_**
+A relação só funcionou depois de adicionar de forma explicita o nome da classe a chave estrangeira
+
+Localização: 
+[app/models/project.rb](https://github.com/brailog/backend-bxh/blob/testquery/app/models/project.rb)
+
+Ex. Não funcionou
+
+```ruby
+class Project < ApplicationRecord
+  belongs_to :company
+end
+```
+Ex. Funcinou 
+
+```ruby
+class Project < ApplicationRecord
+  belongs_to :company, class_name: 'Company', foreign_key: 'company_id'
+end
+```
+
+
+ 
