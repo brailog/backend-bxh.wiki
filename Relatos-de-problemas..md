@@ -48,8 +48,7 @@ end
 Enfrentei um problema no _models_, quando fui fazer um _JOIN_ (uma relação entre Company e Project) para listar os projetos de uma determinada empresa eu tive um problema, o rails não conseguia identificar a relação entre as duas entidades. Pelo que pesquisei tudo estava no models em relação a dependendo de **_has_many, belongs_to[...]_**
 A relação só funcionou depois de adicionar de forma explicita o nome da classe a chave estrangeira
 
-Localização: 
-[app/models/project.rb](https://github.com/brailog/backend-bxh/blob/testquery/app/models/project.rb)
+**Localidade: **[app/models/project.rb](https://github.com/brailog/backend-bxh/blob/testquery/app/models/project.rb)
 
 Ex. Não funcionou
 
@@ -65,6 +64,23 @@ class Project < ApplicationRecord
   belongs_to :company, class_name: 'Company', foreign_key: 'company_id'
 end
 ```
+
+***
+**Localidade:** [app/controllers/projects_controller.rb](https://github.com/brailog/backend-bxh/blob/testquery/app/controllers/projects_controller.rb)
+Bom, da serie programação orientada a gambiarra acredito que para fazer a query que retorna o JSON (Projetos por empresas) não está implementando da melhor forma
+
+```ruby
+  def index
+    if !params[:company_id].nil?
+      @projectsbycompanyid = Project.joins(:company).where(projects: { company_id: params[:company_id] })
+      render json: @projectsbycompanyid
+    else
+      @projects = Project.all
+      render json: @projects
+    end
+  end
+```
+
 
 
  
