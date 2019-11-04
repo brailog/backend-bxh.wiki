@@ -29,6 +29,9 @@ e não:
 
 Para se manter as características de independência dos teste _(FIRST)_ é for preciso criar um método para dar um "get" em um ID aleatório, acredito que não implementei a forma mais efetiva para esse método 
 
+## V1 
+o problema dessa versão é que pode entrar no loop infinito não encontrando nenhum ID valido, isso por que
+se existir 20 elementos no banco, mas todos estão indo de 15 até 35. Se você perceber, o rand vai procurar valores entre 1 e 20, ou seja, apenas 5 desses valores aleatórios podem ser validos.
 ```ruby
 def getRandomId
     # Método recursivo para retornar um ID valido para usar como teste.
@@ -42,6 +45,27 @@ def getRandomId
     end
 end
 ```
+## Versão Atual
+Na versão atual, esse problema é reduzido, procurando sempre pelo ID inicial e o ID final, melhorando as
+chances do "_algoritmos_" encontrar um ID aleatório.
+
+```ruby
+def getRandomId
+    # Método recursivo para retornar um ID valido para usar como teste.
+    json = self.class.get("/companies",@options2)
+    randId = rand json.first["id"]..json.last["id"]
+    checkid = getCompany(randId)
+    if checkid.code == 404 # Se o CODE retornar 404 isso quer dizer que não encontrou um ID entre os aleatorios
+        getRandomId        # Então de forma recursiva a função procurar um novo
+    else
+        randId
+    end
+end
+```
+
+
+
+
 
 ***
 
