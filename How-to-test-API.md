@@ -4,3 +4,8 @@ O teste valida a requisição com o servidor e se os métodos _POST, GET, PUT, D
 
 Chegando na pasta, apenas é preciso executar digitando _cucumber_ e esperar o teste ser executado. 
 
+* * *
+
+Para testar usando _RSPEC_ basta executar o seguinte comando na "_raiz_" do projeto;
+
+**rspec spec/models/arquivo.rb**
