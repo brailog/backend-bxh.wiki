@@ -106,7 +106,7 @@ Bom, da serie programação orientada a gambiarra acredito que para fazer a quer
 ```
 
 ***
-## Problema ainda não resolvido; 
+## Problema ainda não resolvido [RESOLVIDO]; 
 
 eu simplesmente não sei o porque o company está sendo considerado vazio, esse trecho de codigo foi uma tentativa desesperada e inútil de fazer funcionar, mesmo passando de forma explicita um valor e mesmo passando um objeto da empresa ele não aceita
 
@@ -136,6 +136,35 @@ RSpec.describe Project, :type => :model do
   end
 end
 ```
+## Resolução 
+Ainda não acho satisfatório mas está melhor que o anterior e o primordial, está rodando! 
+Organizei as pastas no spec e comecei a usar _factorygirl_ e separei todos os .define no arquivo **factories**
+acredito que é preciso passar um objeto ou algo do gênero para a variável da chave estrangeira, segue o script;
 
+```ruby
+require 'faker'
 
- 
+company = Company.new(
+    {
+    "name":"Heller LLC",
+    "description":"Synergistic next generation matrices",
+    "cnpj":"31171156000754",
+    "phone":"(346) 103-3387 x790",
+    "email":"nathan@mcdermott.net",
+    "password":"12345678"
+    }
+)
+
+company.save!
+
+FactoryGirl.define do
+    factory :project do
+        name { Faker::Game.title }
+        description { Faker::Movies::VForVendetta.speech }
+        link1 { "www."+Faker::DcComics.hero+".com" }
+        link2 { "www."+Faker::DcComics.villain+".com" }
+        category { Faker::Music.genre }
+        company_id { company.id }
+    end 
+end
+```
